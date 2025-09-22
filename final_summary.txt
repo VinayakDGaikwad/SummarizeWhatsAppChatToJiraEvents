@@ -1,0 +1,1081 @@
+Okay, here's a Jira timeline summary broken down into actionable entries, based on the provided text:
+
+**August 18, 2024**
+
+*   **Task:** Implement End-to-End Encryption - (Completed)
+*   **Task:** Group Creation & Renaming - Created "Hca" group, renamed to "H.C.A", edited description.
+*   **Information Sharing:** Nivedita Tiwari shared company legitimacy information.
+
+**August 19, 2024**
+
+*   **Task:** Group Icon Change & Deletion - Group icon was changed and then deleted.
+*   **Task:** Meeting Schedule Update - Presentation practice schedule moved to 5 pm.
+*   **Task:** Logistics Coordination - Group members coordinated travel plans, location details, and addressed potential rain.
+*   **Task:** Data Sharing - Link to http://www.nitttrc.edu shared.
+
+
+**August 20, 2024**
+
+*   **Task:** Individual To-Do List - Inayak Gaikwad: Fix LinkedIn profile, book bus ticket, watch lectures at 2x speed, pack dress, avoid bad language.
+*   **Task:** Trip Planning - Inayak Gaikwad planned trip to Pune and Nashik with others.
+*   **Task:** Group Expansion - Darshan Gawali added to the group.
+*   **Task:** Internship Discussion - Discussions regarding intern roles, profiles, and internship/accommodation details.
+
+
+
+**August 21, 2024**
+
+*   **Task:** Communication - Playful comment about someone falling down the stairs.
+*   **Task:** Meeting Logistics - Discussions about meeting times, considering audio options (WhatsApp/Meet).
+*   **Task:** Presentation Review - Group members discussed revising PowerPoint presentations.
+
+
+**August 22, 2024**
+
+*   **Task:** Data Request - Request for Aadhar card data and photos.
+*   **Task:** Documentation Planning - Planning to start working on version 2 documents. Request for sample images.
+*   **Task:** Tech Stack Discussion - Discussion about tech stack and meeting with Piyush sir.
+*   **Task:** Meeting Scheduling - Meeting scheduled for the day after tomorrow.
+
+
+
+**August 23, 2024**
+
+*   **Task:** Tech Stack Decision - Plan to decide on tech stack the next day.
+*   **Task:** Piyush Availability - Need to ask Piyush for availability due to his brother's wedding.
+*   **Task:**  Piyush Role - Piyush's role for guidance in the project.
+*   **Task:** Meeting Scheduling -  Earliest meeting time discussed, considering 6 am meeting the next day.
+
+
+**August 24, 2024**
+
+*   **Task:** Jira Invitation - Inayak Gaikwad invited someone to accept a Jira invitation.
+*   **Task:** Invitation Issue - Discussion about not receiving the invitation and checking spam folders.
+*   **Task:** Meeting Scheduling - Vedant Ghodekar proposed rescheduling a meeting for the next day at 7 am or in the evening.
+*   **Task:** Meeting Location -  Planning to meet at Deccan metro station.
+
+
+
+**Notes for Jira:**
+
+*   **Assignees:**  (You'll need to assign these tasks to the appropriate team members).
+*   **Priority:** (Assess and set priority levels based on urgency).
+*   **Dependencies:** (Identify any dependencies between tasks).
+
+Do you want me to refine this further, perhaps by adding specific details or focusing on a particular area of discussion?
+Okay, here’s a Jira timeline entry summary based on the provided text, broken down into actionable points:
+
+**Jira Timeline Entry: Tech Meet & Discussion - August 29th - September 1st**
+
+**Summary:** A group of individuals (Inayak, Vedant, Nivedita, & potentially others) held a technical discussion, explored potential meeting locations, and made plans for future collaboration.
+
+**Key Actions & Timeline:**
+
+*   **August 29th:**
+    *   **12:00 PM - 6:00 PM:** Initial meetup at Phoenix (Near Food Court/Burger King) - Discussion on tech stack, possible architectures, and edge detection.
+    *   **6:00 PM - 9:00 PM:** Further discussion around meeting, call drops, and technical discussions on edge detection and possible architectures.
+*   **August 30th:**
+    *   **17:21:** Vedant asks "Meeting kb hai?? (When is the meeting?)"
+    *   **18:56:** Inayak requests photos from the day.
+*   **August 31st:**
+    *   **23:32:** Nivedita confirms desire to meet.
+*   **September 1st:**
+    *   **12:00 PM - 3:30 PM:** Planned online meet at 3:00 PM.
+    *   **Ongoing:** Inayak will send a YouTube link for reference on annotations.
+    *   **Ongoing:**  Inayak to send descriptions, editing, and a title slide for a video.  Discussion around reading an article.
+
+**Notes:**
+
+*   **Location:** Phoenix (Near Food Court/Burger King)
+*   **Topics:** Edge detection, possible architectures, tech stack, video annotations, dataset discussion (layoutlmv3, FunSD), LLM Mode discussion.
+*   **Follow-up:**  Need to clarify the time of the online meeting (3:00 PM) and confirm attendee availability.
+
+---
+
+Would you like me to elaborate on any of these points, or create a more detailed breakdown?
+Okay, here's a breakdown of the text, formatted into Jira timeline entries with estimated effort (assuming each entry represents a task within a sprint – adjust as needed):
+
+**Sprint 1: Project Setup & Data Exploration (Estimated: 10-15 Story Points)**
+
+*   **Task 1: Project Initialization & Repository Setup** (2 Story Points) – @inayak Gaikwad -  Setting up the initial project repository (including branch naming convention).
+*   **Task 2: Data Collection & Initial Dataset Review** (3 Story Points) – @inayak Gaikwad - Reviewing initial 5000 image dataset – identification of initial categories.
+*   **Task 3: Model Exploration & Initial Experimentation** (5-8 Story Points) – @inayak Gaikwad - Exploring potential models for document type identification and logo detection.
+*   **Task 4: Google Vision Integration Research** (2-3 Story Points) – Nivedita Tiwari - Researching and evaluating Google Vision API for feature extraction – a key recommendation.
+
+**Sprint 2: Model Training & Accuracy Improvement (Estimated: 15-20 Story Points)**
+
+*   **Task 5: Data Cleaning & Label Enhancement** (8-10 Story Points) – @inayak Gaikwad - Cleaning and expanding the 5000 image dataset - adding a new label for “unclear” photos.
+*   **Task 6: Model Training & Validation (Initial)** (5-7 Story Points) – @inayak Gaikwad - Training the chosen model with the cleaned dataset and tracking initial accuracy.
+*   **Task 7:  Accuracy Analysis & Parameter Tuning** (3-5 Story Points) – @inayak Gaikwad -  Analyzing validation accuracy (98.36%) and starting initial parameter tuning.
+
+**Sprint 3: Refinement & Deployment Planning (Estimated: 10-15 Story Points)**
+
+*   **Task 8:  Scaling the Project** (3-5 Story Points) – @inayak Gaikwad - Discussing scalability considerations for the project and potential information extraction automation.
+*   **Task 9:  Deployment Planning** (5-8 Story Points) – @inayak Gaikwad -  Begin outlining deployment requirements (flow, security, and deployment).
+*   **Task 10: Documentation & Sign-in Set-up** (2-3 Story Points) – @inayak Gaikwad - Setting up the authentication flow and requesting token access key.
+    
+**Ongoing/Cross-Sprint Tasks:**
+
+*   **Task 11: Continuous Monitoring & Feedback** –  Nivedita Tiwari –  Regularly monitoring model performance, gathering feedback, and adjusting as needed. (Ongoing)
+*   **Task 12: Communication & Coordination** – All – Maintaining clear communication and coordination among team members (ongoing).
+
+**Notes & Considerations:**
+
+*   **Story Points:**  These are estimates, adjust based on team velocity.
+*   **Dependencies:**  Consider dependencies between tasks.
+*   **@mentions:** The @mentions are for Jira notifications and task assignments.
+*   **"Milind sir"**:  This seems to be a figure for seeking guidance - investigate the context of this.
+
+To help me refine these timeline entries even further, could you tell me:
+
+*   What is the overall goal of this project? (e.g., Create an image recognition system for a specific purpose?)
+*   Are there any specific technologies or frameworks being used?
+Okay, here's a breakdown of the text, formatted for Jira timeline entries:
+
+**Technical Task - Model Deployment & Prediction**
+
+*   **12/10/24, 20:48** - Meeting Scheduled with Milind Sir - Discussing Model Deployment
+*   **12/10/24, 20:48 - 13/10/24, 11:59** - Initial Setup & Planning for Prediction Pipeline
+    *   Discussion on Google Meet links for collaboration
+    *   Initial discussion of storage usage
+*   **13/10/24, 09:37 - 13/10/24, 13:30** - Building Prediction Pipeline
+    *   Script development for image preprocessing, prediction, and model loading.
+    *   Incorporating S3 image URL input for prediction.
+    *   Exploring Flask API for prediction serving (localhost:5000/predict).
+*   **13/10/24, 12:30 - 13/10/24, 13:30** - Dockerfile Setup & Model Loading
+    *   Dockerfile creation for containerization (Python environment, dependencies, model copy).
+    *   Requirements file definition (TensorFlow, Pillow, Boto3, Flask).
+    *   Example `predict.py` script for model loading and prediction.
+
+
+**Meeting Notes - Team Coordination**
+
+*   **12/10/24, 20:48** - Initial meeting scheduled with Milind Sir.
+*   **13/10/24, 09:37** - Proposed a call at 12:00 to prepare for the meeting.
+*   **13/10/24, 11:59** - Nivedita Tiwari confirmed 12:00 as the call time.
+*   **13/10/24, 10:41** - Inayak Gaikwad raised concern about storage usage.
+*   **13/10/24, 12:30** - Discussion on mobile testing.
+*   **13/10/24, 12:41** - Share Google Meet link for coordination.
+
+---
+
+**Notes:**
+
+*   This breakdown focuses on key tasks and decisions. You can expand these entries with more specific details from the original text.
+*   Adjust the timing and description of the Jira entries to match your project’s workflow.
+*   Consider using tags (e.g., "model-deployment", "prediction", “Docker”) for better organization.
+Okay, let's start. I'm ready to summarize text for you. Please paste the text you want me to work with.
+Okay, let's do this.  Please paste the text you would like me to summarize.
+Okay, I'm ready to summarize. Please provide the text you'd like me to work with. 😊
+
+
+**Do you want me to:**
+
+*   **Summarize some actual text?** (Please provide the text.)
+*   **Answer a question?**
+*   **Do something else entirely?**
+Okay, let’s start with that.  To help me summarize it for you, I need the text. Please paste it here. 😊
+
+Okay, let’s get this straight.  I need the text you’re referring to.  Please paste it in and I'll summarize it for you. 😊
+Okay, I'm ready to summarize! But I need the text you want me to summarize. Please paste it here. 😊
+That's a fantastic and surprisingly complex story!
+
+**Here's a breakdown of the key elements you could use for Jira tickets:**
+
+**I.  The Core Narrative (Big Picture)**
+
+*   **Ticket Title:**  "Understanding of the Dragon's Return"
+    *   **Description:** This is the overall summary of the story's theme - the return of the dragon signifies a significant disruption and a need for change.  It’s not just about a dragon, it’s about something bigger being reborn or challenged.
+    *   **Status:** (To Do/Complete - depending on your process)
+
+**II. Key Moments & Themes (Breakdown for Tickets)**
+
+*   **Ticket 1: "The First Sign - The Seed of Doubt"**
+    *   **Description:**  (Summarize the scene where the first hints of the dragon's return are seen – e.g., a strange storm, an old prophecy being fulfilled, a feeling of unease).  It's a crucial point of no return.
+    *   **Priority:** High - This is where the story shifts to a new direction.
+    *   **Status:** To Do / Complete
+
+*   **Ticket 2: “The Awakening - The Dragon’s Fury”**
+    *   **Description:** (Detail the scene when the dragon truly awakens – the first violent manifestation of its return. Focus on the power and disruption it causes).
+    *   **Priority:** High – This is the escalation point.
+    *   **Status:** To Do / Complete
+
+*   **Ticket 3: “The Choice - Acceptance or Resistance”**
+    *   **Description:** (Focus on the characters’ reactions and decisions – who accepts the return, who tries to fight against it, and the consequences of their choices).
+    *   **Priority:** Medium – This is central to the character arcs.
+    *   **Status:** To Do / Complete
+
+*   **Ticket 4: “The Climax – Dragon vs. [Opposing Force]”**
+    *   **Description:** (Detailed account of the main confrontation, the struggle, and the ultimate outcome.  Emphasis on strategy, sacrifice, and the overall power dynamic).
+    *   **Priority:** High – This is the peak action.
+    *   **Status:** To Do / Complete
+
+*   **Ticket 5: "Resolution - Rebuilding or Adaptation"**
+    *   **Description:** (Details the aftermath – how the world has changed, the new status quo, and the lessons learned).
+    *   **Priority:** Medium – The final state.
+    *   **Status:** To Do / Complete
+
+**III.  Key Characters (Optional - for Character-Focused Tickets)**
+
+*   *For each significant character, create a ticket detailing their role, motivations, and arc.*
+
+**Important Considerations for Jira:**
+
+*   **Epic vs. Story:**  The whole narrative would likely be an “Epic” – a larger piece of work.  Each of the above tickets would be “Stories” – smaller, manageable tasks.
+*   **Acceptance Criteria:**  For each ticket, define clear acceptance criteria – what needs to be true for the story to be considered complete.
+*   **Dependencies:**  If one ticket depends on another, link them in Jira.
+
+To help me refine these tickets even further, could you tell me:
+
+*   What is the overall goal you’re trying to achieve with these Jira entries? (e.g., Project Planning, Character Analysis, Storyboarding)
+*   Are there any specific aspects of the story you want to focus on with the tickets?
+Alright, let's do this.
+
+Here’s a breakdown of how to approach making Jira timeline entries from text, followed by some example points:
+
+**1. Understanding the Goal:**
+
+*   **Jira as a Tool:** Jira is primarily for tracking work, so your summary should be clear about *what* needs to be done, *who* is responsible, and the expected **when**.
+*   **Timeline Focus:**  You’re building a timeline, meaning a sequence of actions over time.
+
+**2. Key Elements for Jira Timeline Entries:**
+
+*   **Summary (Concise):** A short, descriptive title of the task. (e.g., "Design Mockups," "Code Feature X")
+*   **Assignee:**  The person responsible for completing the task.
+*   **Start Date:** When the work should begin.
+*   **End Date (or Estimated Duration):** When the work should be completed.
+*   **Priority:** (e.g., High, Medium, Low) - How important is this task?
+*   **Description (Optional, but Recommended):**  Brief details to provide context.
+
+**3. Example Summary Points Based on Text (Let's Assume the Text Says Something Like This):**
+
+**Original Text (Example):**
+
+"The team will begin working on the user authentication module. Sarah will lead the design, and David will handle the backend coding. The deadline for the initial functional version is two weeks from today."
+
+**Jira Timeline Entries (Based on the Above Text):**
+
+*   **Entry 1:**
+    *   **Summary:** "Implement User Authentication"
+    *   **Assignee:** Sarah
+    *   **Start Date:** (Today’s Date + 1 Day)
+    *   **End Date:** (Today’s Date + 14 Days)
+    *   **Priority:** High
+
+*   **Entry 2 (potentially):** (If more detail is present in the text)
+    *   **Summary:** "Design User Authentication Flow"
+    *   **Assignee:** Sarah
+    *   **Start Date:** (Today’s Date + 1 Day)
+    *   **End Date:** (Today’s Date + 7 Days)
+    *   **Priority:** Medium
+
+---
+
+**To help me summarize *your* text effectively, please provide the text you want me to work with!**  I’ll then create a bulleted list of Jira timeline entries.
+Okay, let's do this. Here’s a summary, ready for your Jira timeline entries.
+
+**Summary:**
+
+*   **Project Goal:** Successfully launch the new marketing campaign, focusing on generating leads and brand awareness within the Q4 timeframe.
+*   **Phase 1 - Planning (Week 1-2):**  This involves defining the campaign's objectives, identifying target audiences, conducting competitive research, and developing a detailed marketing strategy.
+*   **Phase 2 - Execution (Week 3-8):** This is where the campaign runs. This includes:
+    *   **Content Creation:** Development of campaign content, including social media posts, blog posts, and email templates.
+    *   **Channel Activation:** Implementing the marketing campaign across relevant channels, including social media platforms, search engines, and email marketing.
+    *   **Paid Advertising:** Running paid advertising campaigns to reach a wider audience.
+*   **Phase 3 - Analysis & Optimization (Week 9-12):**  Data analysis, campaign monitoring, and implementing optimizations to maximize campaign effectiveness.  This includes A/B testing, tracking key metrics (e.g., leads generated, website traffic, social media engagement), and making adjustments to optimize campaign performance.
+
+**Note:** This is a high-level summary. You'll need to break down each phase into more specific tasks and subtasks within Jira.
+
+**Do you want me to:**
+
+*   Help you create Jira tickets for each phase?
+*   Expand on any of these areas?
+*   Focus on a particular aspect of the campaign (e.g., content creation, paid advertising)?
+Okay, here's a bullet-point summary of the text, formatted for Jira timeline entries. I've grouped thematically for better organization:
+
+**October 2024 - Technical & Workflow Discussions**
+
+*   **15/10/24:** Initial inquiry from Nivedita Tiwari about automating tasks, discussing Selenium.
+*   **23/10/24:** Vedant expresses a bad mood & inability to meet up due to an interview. Discussion around offline meetings in Phoenix.
+*   **27/10/24:** Inayak shares BrowserStack alternatives & Docker Firefox links.
+*   **28/10/24:** Inayak suggests automation plugins and focusing on minimum requirements.
+*   **29/10/24:** Technical troubleshooting – Inayak’s tables have no records, Vedant clarifies URL for region creation, Nivedita confirms receiving a message and working on IT returns.
+*   **30/10/24:** Technical Discussions - Inayak seeks help with user role changes in Jira, Vedant suggests DB-level changes.
+
+**October 2024 - Collaboration & Logistics**
+
+*   **15/10/24:** Initial inquiry from Nivedita Tiwari about automating tasks, discussing Selenium.
+*   **23/10/24:** Discussion around meeting offline at Phoenix after 7:30 pm.
+*   **29/10/24:** Inayak & Nivedita discuss potential travel plans
+*   **30/10/24:** Inayak asks about celebrating Diwali.
+
+**October 2024 - Resource Sharing & Education**
+
+*   **27/10/24:** Inayak shares BrowserStack alternatives & Docker Firefox links.
+*   **28/10/24:** Vedant shares a link about Docker Firefox and encourages others to check it out.
+
+**November 2024 - Planning & Implementation**
+
+*   **01/11/24:** Inayak discusses multi-agent orchestration platform.
+*   **01/11/24:** Vedant plans to send a video of setup later.
+*   **01/11/24:** Nivedita discusses discussions with Vicky sir about dates for a meeting.
+
+---
+
+**Notes for Jira:**
+
+*   **Assignees:**  (You'll need to assign these to the appropriate team members.)
+*   **Priority:** (Adjust based on urgency - some technical discussions might be higher priority.)
+*   **Details:** Expand each bullet point in Jira with more context from the original text.
+*   **Linked Issues:**  Link related Jira issues together.
+
+Would you like me to elaborate on any of these points or perhaps adjust the categorization?
+Okay, here’s a Jira timeline entry summary based on the provided text, broken down into actionable bullet points:
+
+**Jira Timeline Entry - Group Discussion & Planning (Nov 3 - Nov 5, 2024)**
+
+*   **Initial Planning (Nov 3rd):** Group discussion initiated regarding potential protest activities and meeting times. Inayak Gaikwad made bookings.  Meeting at Ramwadi was decided.
+*   **Movie Discussion & Logistics (Nov 4th):**  Group was analyzing "The Big Short" and discussing online meetings via Discord.  Vedant Ghodekar shared resources/cost details related to applications & AWS services. Shared contact details for Adani Cements Limited.
+*   **Confirmation & Refinement (Nov 5th):** Confirmation of meeting at 5:00 AM. Vedant Ghodekar initiated a call appointment. Focus shifted to supply chain optimization and cost analysis.  Nivedita jokingly reminded everyone to not drive without a license.
+
+**Key Actions & Considerations:**
+
+*   **Meeting Time:** Firmly set at 5:00 AM.
+*   **Location:** Ramwadi.
+*   **Resource Allocation:** Vedant is leading cost analysis & resource planning (AWS, Domain Costs).
+*   **Communication Channels:** Utilizing Discord for ongoing discussions.
+*   **Safety Reminder:** Important to confirm licensing requirements before any travel planning.
+
+---
+
+Would you like me to elaborate on any of these points, or perhaps create a more detailed timeline breakdown?
+Okay, here’s a breakdown of the text, formatted as Jira timeline entries, focusing on key tasks and discussions:
+
+**Timeline Entry 1: (08/11/24) – Payment & Initial Setup**
+
+*   **Summary:** Discussion regarding a 3000 rupee payment and initial access setup.
+*   **Details:**  Agreement reached on payment; instructions provided for accessing the development URL.  Focus on deploying to localhost for initial testing.
+
+**Timeline Entry 2: (08/11/24 - Ongoing) – Figma Component Design & Review**
+
+*   **Summary:**  Establish Figma design system and component structure.
+*   **Details:**  Instructions given to convert components and organize them in specific folders.  Emphasis on working locally and sharing screenshots. Tailwind CSS is suggested. Referencing HDFC Bank and ICICI Bank for design inspiration.
+
+**Timeline Entry 3: (08/11/24 - Ongoing) – Access Request & Troubleshooting**
+
+*   **Summary:**  Multiple access requests and troubleshooting issues.
+*   **Details:** Nivedita Tiwari requested access; Inayak Gaikwad reported an issue with download functionality, seeking help from Vedant.  Login credentials shared.
+
+**Timeline Entry 4: (08/11/24 - Ongoing) – Receipt Generation & Notifications**
+
+*   **Summary:** Discussion about the receipt generation system and notification process.
+*   **Details:**  The need for efficient filing and approval times for notifications was highlighted. Admin task to integrate the system. Focus on minimal information displayed to users.
+
+**Timeline Entry 5: (08/11/24 - Ongoing) – Map Design & Survey Preparation**
+
+*   **Summary:** Initial discussion regarding map design and survey preparation.
+*   **Details:**  Discussion about the map design in Figma, where survey papers were being prepared. Plans to finalize the design were postponed.
+
+**Timeline Entry 6: (08/11/24 - Ongoing) – UI Design Principles & User Focus**
+
+*   **Summary:** Emphasis on simplicity, Hindi/Marathi language and accessible design.
+*   **Details:**  The importance of a simple UI for rural users was stressed.  Recommendations included using Hindi/Marathi language in descriptions and drawing inspiration from the HDFC Bank website.
+
+**Timeline Entry 7: (08/11/24 - Ongoing) – Git Commit Practices & Collaboration**
+
+*   **Summary:**  Discussion around Git workflow and best practices.
+*   **Details:**  Sharing links relating to good Git commit practices was undertaken. Discussion of merging during a pull request for practice.
+
+---
+
+**Notes for Jira:**
+
+*   **Assignee:**  Consider assigning these entries to the appropriate team members.
+*   **Priority:**  Assess the priority of each task based on the level of urgency.
+*   **Dependencies:**  Note any dependencies between these tasks.
+*   **Status:** Use the Jira status fields to track progress.
+
+Do you want me to break down any particular part of the text further, or create a summary focusing on a specific aspect (e.g., design choices, technical issues)?
+Here’s a Jira timeline entry summary based on the provided text, broken down into actionable items:
+
+**Project: [Insert Project Name Here]**
+
+**Timeline Summary:**
+
+*   **Immediate (Next 24-48 Hours):**
+    *   **Code Migration:** Initiate code migration to Next.js and Drizzle, focusing on schema adjustments and CRUD operations. (Based on discussion with Vedant)
+    *   **Data Handling:**  Implement .XLS sheet for data handling to streamline information entry and validation.
+    *   **Data Type Changes:** Convert decimal values to integers and utilize timestamp instead of date for easier updating, as suggested by Vedant.
+*   **Short-Term (Next 3-7 Days):**
+    *   **UI/UX Design Review:** Review and implement the home page and profile page layout changes (reverting to the old design if needed).
+    *   **Location Input & Rate Calculations:**  Explore the use of a map for location input and develop rate calculations (consider Geometry point data structure with Postgres and Drizzle).
+    *   **Project Scalability:** Investigate casbin.org for project scalability and implementation.
+*   **Ongoing:**
+    *   **Code Documentation:**  Utilize code as documentation to reduce maintenance overhead.
+    *   **Testing & Validation:**  Thoroughly test all implemented changes.
+    *   **Collaboration & Communication:** Maintain consistent communication, especially with Vedant Ghodekar, leveraging WhatsApp for code sharing.
+*   **Future Planning (Post-Exams):**
+    *   **Resume Submission:**  Send resumes to a designated group for potential hiring opportunities.
+    *   **Call Scheduling:** Schedule a call to discuss progress and address technical issues (API keys, routes, rewrites).
+    *   **Trip to Nashik:**  Plan a trip to Nashik on Saturday and Sunday to discuss work and progress.
+
+**Key Contacts:**
+
+*   Vedant Ghodekar:  Primary technical lead, critical for design and implementation guidance.
+*   (Google Meet Link: https://meet.google.com/zod-ycmh-gdp)
+
+**Notes:**
+
+*   Prioritize tasks based on dependencies and urgency.
+*   Regular check-ins with Vedant are crucial.
+
+---
+
+To help me refine this even further, could you tell me:
+
+*   What is the project this timeline is for?
+*   Are there any specific features or deliverables that are particularly important?
+Here’s a Jira timeline entry summary based on the provided text:
+
+**Overall Theme:** Project collaboration, technical troubleshooting, and scheduling updates.
+
+**Key Tasks/Timeline Points:**
+
+*   **Initial Scheduling:** Nivedita Tiwari requested a meeting at 8:30 AM.
+*   **Meeting Setup:** Nivedita shared a Google Meet link and code for joining.
+*   **Resource Availability:** Inayak Gaikwad confirmed unavailability of two seats and planned to attend the next day.
+*   **Technical Troubleshooting - Environment Variables:** A significant amount of time was spent debugging environment variable issues. Key conversations include:
+    *   Identifying missing variables (AUTH_SECRET, DATABASE_URL, etc.)
+    *   Sharing the contents of the `env.js` file with Nivedita.
+*   **Deployment Update:** Vedant Ghodekar shared a link on deploying Next.js to AWS.
+*   **Collaboration Requests:** Aadesh inquired about data, and Nivedita requested clarification on a call.
+*   **Asset Discussion:** Conversations regarding returning items and receiving a first-hand item without obligations. 
+
+**Notes:**
+
+*   There is ongoing communication regarding the status of deployment and the resolution of technical challenges.
+*   Several individuals are involved, with collaboration and information sharing as core themes.
+
+---
+
+To help me create more targeted Jira entries, could you tell me:
+
+*   What is the project this text relates to?
+*   What is the desired outcome of the Jira entries (e.g., track issues, tasks, bugs, or simply provide an overview)?
+Okay, here’s a Jira timeline entry summary pulled from the text, broken down into bullet points. This is designed to give you a clear outline for creating tasks:
+
+**Jira Timeline Entry - Project Setup & Initial Planning**
+
+*   **Environment Setup (Priority: High)**
+    *   Create a development environment (Docker setup is key).
+    *   Install required dependencies:  Specifically, address version matching issues and package installation problems. (Requires debugging and troubleshooting).
+*   **Environment Variable Configuration (Priority: High)**
+    *   Create `.env` file with correct database URLs (using the “hca-local” URL).
+    *   Validate environment variables using Zod and `@t3-oss/env-nextjs` (consider using `SKIP_ENV_VALIDATION` temporarily during development).
+    *   Handle potential errors by setting empty strings as `undefined`.
+*   **Initial System Design (Priority: Medium)**
+    *   Define the scope of the "Produce Price Forecasting System for Small and Marginal Farmers in India."
+    *   Determine the system's core features and functionality.
+*   **Cloud Integration (Priority: Low)**
+    *   Request AWS credentials for integration with cloud models.
+*   **Tooling & Resources**
+     * Research commitizen for version control. (https://www.npmjs.com/package/commitizen)
+*   **Stakeholder Coordination (Priority: Medium)**
+    *   Schedule a meeting with Nivedita Tiwari -  Targeting December 28th, 12:00 PM.  Establish a backup communication plan (e.g., wake-up call).
+* **Legal and Financial Consultation (Priority: Low)**
+    *   Secure professional legal and financial advice regarding equity distribution.
+    *  Confirm ownership stake, which may exceed 50%, and understand vesting schedules (typically 4-year with 1-year cliff).
+
+---
+
+**Notes for Jira:**
+
+*   **Assignee:**  (To be assigned to the responsible team or individual)
+*   **Estimate:** (Add an estimate of time needed for each task - this will need to be determined)
+*   **Dependencies:**  These tasks likely depend on each other, so establish a logical sequence.
+
+Would you like me to elaborate on any of these points or create a more detailed breakdown?
+Okay, here’s a breakdown of the text, summarized into Jira timeline entries. I've aimed for clarity and actionable items:
+
+**Overall Themes:**
+
+*   **Tech Stack Discussions:** Heavy focus on selecting and implementing tech (Django, FastAPI, Azure, AWS, serverless)
+*   **Caching & Performance:** Significant conversation around caching strategies for API responses and overall performance optimization.
+*   **Meeting Coordination:** Scheduling, confirmations, and sharing information.
+*   **Issue Resolution:** Support requests and troubleshooting.
+
+**Jira Timeline Entries:**
+
+*   **11:00 AM - 11:30 AM:** Nivedita Tiwari - Meeting Scheduled - Discussing current project status, potential roadblocks.
+*   **14:04 - 14:15:** Inayak Gaikwad - Requesting Assistance -  Needs help with caching REST API responses before rendering. Investigating performance bottlenecks.
+*   **14:36-14:45:** Discussion about buying items and finalizing the amount.
+*   **14:45-15:00:** Discussion about selecting tech stack.
+*   **15:00 - 15:30:** Tech Stack Decision -  Agreement reached on using Django on Vercel, PostgreSQL, and considering FastAPI.
+*   **15:30 - 16:00:** Data Loading & Analysis - Discussing product-wise growth analysis and data loading strategies.
+*   **16:00 - 16:30:**  Caching Strategy - Investigating and implementing caching techniques to improve API response times.
+*   **16:30 - 17:00:**  Technical Support - Inayak G. seeking support regarding data loading and API response caching.
+*   **05/01/25 - 07/01/25:**  Tech Stack Research & Exploration -  Detailed discussions about serverless computing, Azure vs. AWS,  Next.js, and the potential use of Flask.
+*   **07/01/25 - 11:00 AM:**  Databrick Job - Setting up a Databrick job to run Python code on data, pulling from PostgreSQL.
+
+---
+
+**Notes:**
+
+*   **Specificity:** These are high-level summaries.  To use these in Jira, you’d need to add more detail like assignee, priority, and specific tasks.
+*   **Context:**  The conversations were often interwoven. Consider grouping related discussions under a single entry.
+
+Would you like me to refine this summary or focus on a particular aspect (e.g., tech stack decisions, caching, or meeting coordination)?
+Okay, here’s a breakdown of those text snippets into Jira timeline entries, focusing on actionable items and key discussions:
+
+**1. Data Processing & Cloud Platform Comparison**
+
+*   **Task:** Investigate and compare AWS Lambda, Vercel, and Azure for data processing performance.
+*   **Details:**  Evaluate time limits, cost, and ease of use.
+*   **Priority:** High – Impacts long-term strategy.
+*   **Assigned To:** [Team Lead/Data Engineer]
+*   **Related Discussions:** Text snippet 1
+
+**2. Data Storage & Cost Analysis**
+
+*   **Task:** Determine optimal data storage strategy (PG vs. S3) and associated costs.
+*   **Details:** Assess query performance, data redundancy requirements, and storage costs.  Understand AWS payment cycles (monthly end).
+*   **Priority:** Medium – Impacts budget and architecture.
+*   **Assigned To:** [Finance/Data Engineer]
+*   **Related Discussions:** Text snippet 2
+
+**3. DataFlow Tool - Spark & Ecosystem**
+
+*   **Task:** Research and evaluate Flow conversion tools utilizing Spark.
+*   **Details:** Investigate tools like those discussed by Nivedita Tiwari and others, focusing on processing, storage, and analytics.  Consider open-source options and the involvement of companies like Microsoft.
+*   **Priority:** Medium - Exploring newer technologies.
+*   **Assigned To:** [Data Engineer/Architect]
+*   **Related Discussions:** Text snippet 3
+
+**4. Code Issue & Environment Setup**
+
+*   **Task:** Address Next.js code errors and configure development environment.
+*   **Details:** Resolve issues reported by Inayak Gaikwad, including ESLint conflicts and repository cloning.
+*   **Priority:** High – Blocking progress.
+*   **Assigned To:** [Inayak Gaikwad/Senior Developer]
+*   **Related Discussions:** Text snippet 4
+
+**5.  Cost & Payment Clarification**
+
+*   **Task:**  Confirm AWS billing cycle and payment deduction schedule.
+*   **Details:**  Understand the timing of payments for AWS cloud services.
+*   **Priority:** Low -  Operational clarity
+*   **Assigned To:** [Finance/Project Manager]
+*   **Related Discussions:** Text snippet 2
+
+
+---
+
+**Notes for Jira:**
+
+*   **Link Related Discussions:** Use the "Related" field in Jira to link these entries to the full text snippets for context.
+*   **Break Down Tasks:** Consider breaking down these larger tasks into smaller, more manageable subtasks within Jira.
+*   **Add Dependencies:**  Identify any dependencies between these tasks.
+
+Would you like me to refine these entries further, or perhaps generate additional entries based on a specific aspect of the text?
+Here's a bullet point summary of the text, suitable for creating Jira timeline entries:
+
+*   **Branch Management & Communication:** Initial confusion and miscommunication arose during branch creation and pushing changes.
+*   **PR Structure Changes:** Vedant modified the PR response structure and converted a fetch call to a hook.
+*   **Restoration & Collaboration:** Inayak restored Vedant's branch to allow for continued work.
+*   **Communication Challenges:** Inayak expressed frustration with Vedant’s work style and communication.
+*   **Local Changes & Pushing:** Discussion about pushing local changes to a branch.
+*   **Resource Sharing:** Vedant shared a link for a website tutorial tool and mentioned a meeting (but was unavailable).
+*   **Request for Updates:**  Requests were made for the latest dev link with changes.
+
+Would you like me to elaborate on any of these points or adjust the summary for a specific Jira task?
+Okay, here’s a breakdown of the text summarized into Jira timeline entry points, focusing on actions, decisions, and key discussions. This is designed to help you create more detailed and informative entries:
+
+**Timeline Entry Points – Team Analytics Project**
+
+*   **21/01/25, 17:48 – Vedant Ghodekar:**  Identified “Ccd location” - Investigating and clarifying this needs to be a priority. (Potential bug/data issue)
+*   **21/01/25 (Ongoing):** Initial discussions begin regarding analytics dashboards and chart creation. Setting up Redash and SQL commands.
+*   **22/01/25, 15:40 – Inayak Gaikwad:**  Reported issue - Network connectivity problems - Requires immediate troubleshooting and potential location changes.
+*   **22/01/25, 15:52 – Inayak Gaikwad:** Suggested a meeting with Ashwarya madam for purchase data –  Initiate a meeting request and gather relevant data.
+*   **22/01/25, 17:13 – Vedant Ghodekar:** Shared Redash link –  Implement Redash, start analyzing data, and provide guidance to the team.
+*   **22/01/25 (Ongoing):** Discussed server setup – Decision to avoid cloud due to cost; continued discussion on local server analytics.
+*   **22/01/25 (Ongoing):** Addressing SSL negotiation issues – Investigate and resolve.
+*   **23/01/25 (Ongoing):**  Continued discussions on communication issues – Address Nivedita's frustrations and establish clearer communication protocols.
+*   **23/01/25 (Ongoing):** Team banter and light-hearted discussions - Important for team morale, but note as background.
+*   **21/01/25, 17:48 - Vedant Ghodekar:**  Clarification needed around "Ccd location" – Assign task to investigate thoroughly.
+*   **22/01/25, 15:40 – Inayak Gaikwad:** Troubleshooting network connectivity.  Assign to IT/Network team if needed.
+*   **22/01/25, 15:52 – Inayak Gaikwad:**  Request Meeting with Ashwarya Madam - Schedule & prepare.
+*   **23/01/25:** Addressing communication issues - Prioritize and implement clear protocols.
+
+
+
+**Notes for Jira Entry Creation:**
+
+*   **Assignee:**  Assign based on expertise (Vedant for technical guidance, Inayak for issue reporting, etc.)
+*   **Priority:**  Based on impact (Network outage = High,  Data Clarification = Medium)
+*   **Description:**  Expand on the summary with context, specific details, and links to relevant resources.
+
+Would you like me to elaborate on any of these entries, or focus on a particular aspect of the conversation for a more detailed Jira entry?
+Okay, here’s a breakdown of the text, formatted as Jira timeline entries with key action items and decisions:
+
+**Timeline Entry 1: Initial Setup & Ngrok Exploration (09:50 on 29/01/25)**
+
+*   **Summary:** Initial discussions regarding server setup and TCP enablement.
+*   **Action Items:**
+    *   Inayak Gaikwad: Provide instructions for enabling TCP via ngrok (shared link provided).
+    *   Nivedita Tiwari: Acknowledge and follow instructions for ngrok.
+    *   Temporary Use:  Utilize ngrok as a temporary solution while exploring direct SSH access.
+*   **Decision:**  Prioritize initial TCP enablement via ngrok.
+
+**Timeline Entry 2: Redash & Virtualization Challenges (09:50 on 29/01/25)**
+
+*   **Summary:**  Identifying issues with Redash and exploring alternative platforms.
+*   **Action Items:**
+    *   Investigate Redash incompatibility with Windows and virtualization.
+    *   Explore alternative application platforms (Plan B) - Nivedita suggests a new platform.
+*   **Decision:** Redash is not viable on Windows; new platform research is needed.
+
+**Timeline Entry 3: Hardware & Network Configuration (09:50 on 29/01/25)**
+
+*   **Summary:**  Addressing network configuration and hardware considerations.
+*   **Action Items:**
+    *   Inayak Gaikwad:  Guidance on home web server setup and router/firewall configuration.
+    *   Vedant Ghodekar:  Focus on network configuration.
+    *   Nivedita Tiwari: Check server status with the group.
+    *   Inayak: Install OS in the evening; use a display port cable instead of HDMI.
+    *   Inayak: Remove & Reinsert RAM (due to potential displacement).
+*   **Decision:**  Explore options for a permanent network solution (domain, static IP).
+
+
+
+**Timeline Entry 4: Credentials & Support (09:50 on 29/01/25)**
+
+*   **Summary:** Sharing credentials and seeking support.
+*   **Action Items:**
+    *   Inayak: Provide Redash credentials (vd.g@outlook.com, password Nivedita@hca)
+    *   Nivedita: Confirm server status.
+*   **Decision:**  Reliance on temporary credentials until permanent solution is established.
+
+**Timeline Entry 5: Cost Considerations & Long-Term Strategy (09:50 on 29/01/25)**
+
+*   **Summary:** Discussing costs and the need for a scalable solution.
+*   **Action Items:**
+    *   Investigate domain and static IP costs.
+    *   Inayak: Evaluate Ngrok service ($8) as a potential permanent solution.
+*   **Decision:**  Plan for a domain purchase for future scalability.
+
+---
+
+**Notes:**
+
+*   This is a summarization based on the provided text.  Each entry could be expanded with more detail based on surrounding conversations.
+*   I’ve tried to extract the core actions and decisions.
+
+Do you want me to elaborate on any of these entries or perhaps create entries based on specific topics within the text?
+Okay, here's a breakdown of the text, formatted into Jira timeline entries. I've focused on capturing the key actions, decisions, and issues discussed – this should help with assigning tasks and tracking progress.
+
+**Jira Timeline Entries:**
+
+* **Task: Docker Container Setup & Logging**
+    * **Assignee:** Inayak Gaikwad
+    * **Description:**  Investigate and troubleshoot issues related to Docker container setup, including rebuilding the logo.  Specifically address conflicting ports with Postgres.
+    * **Priority:** High – Critical for core functionality.
+    * **Status:** To Do
+
+* **Task: Database Configuration & Data Fetching**
+    * **Assignee:** Inayak Gaikwad
+    * **Description:**  Establish the database on the current server and ensure access for data fetching. (Replicated from multiple sources)
+    * **Priority:** High – Critical for core functionality.
+    * **Status:** To Do
+
+* **Task:  Redash/SQL Querying Setup**
+    * **Assignee:** Inayak Gaikwad, Nivedita Tiwari
+    * **Description:** Implement SQL query functionality using Redash (or similar tool).  Focus on writing SQL queries rather than relying solely on the GUI.
+    * **Priority:** Medium – Important for efficiency.
+    * **Status:** To Do
+
+* **Task:  Server Access & Network Configuration**
+    * **Assignee:** Inayak Gaikwad
+    * **Description:** Make the server accessible over the internet for testing and collaboration.
+    * **Priority:** High – Essential for remote access.
+    * **Status:** To Do
+
+* **Task:  Financial Transaction Discussion & Setup**
+    * **Assignee:** Inayak Gaikwad, Nivedita Tiwari
+    * **Description:** Discuss payment methods and financial transactions.  Implement a system for managing transactions. (Addresses concerns about declining card transactions).
+    * **Priority:** Medium – Important for operational needs.
+    * **Status:** To Do
+
+* **Task: Data Upload & Chart Visualization**
+    * **Assignee:** Nivedita Tiwari, Inayak Gaikwad
+    * **Description:**  Upload purchase data and charts to the server.  Investigate and resolve issues with limited data visibility in charts.
+    * **Priority:** Medium –  Related to reporting and analysis.
+    * **Status:** To Do
+
+* **Task:  Meeting & Collaboration Logistics**
+    * **Assignee:** Inayak Gaikwad, Nivedita Tiwari
+    * **Description:** Coordinate meeting times and logistics.  (Includes discussion about working separately and a planned meeting at 3 pm)
+    * **Priority:** Low – Administrative.
+    * **Status:** To Do
+
+* **Task:  Hardware Purchases**
+    * **Assignee:** Inayak Gaikwad
+    * **Description:** Purchase necessary hardware components (604 + adapter 200 + pci-e card + 1500)
+    * **Priority:** Low – Dependent on other tasks.
+    * **Status:** To Do
+
+* **Task:  Chart Rendering Optimization**
+    * **Assignee:**  Inayak Gaikwad, Nivedita Tiwari
+    * **Description:** Investigate and resolve issues with chart rendering performance – explore different browsers (Firefox).
+    * **Priority:** Medium - Important for user experience.
+    * **Status:** To Do
+
+
+
+---
+
+**Notes:**
+
+*   **Dependencies:**  Many of these tasks are dependent on each other (e.g., database setup needs data fetching, hardware needs data).
+*   **Further Breakdown:** These entries are a high-level overview. Each task would likely need further breakdown into smaller, more manageable sub-tasks.
+
+To help me refine this further, could you tell me:
+
+*   What's the overall goal of this project?
+*   Are there any specific deadlines you're trying to meet?
+Here’s a Jira timeline entry summary based on the provided text:
+
+**Timeline Entry: Server Setup & Billing Discussions**
+
+**Date:** (Based on provided dates - consolidate for a single entry)
+
+**Summary:**  A group of individuals (Nivedita, Vedant, Vinayak, Harish, Aishwarya, Madhuri, and Vedant) are collaborating on server setup and discussing billing discrepancies.
+
+**Key Activities:**
+
+*   **Initial Setup & Collaboration (16:22-17:20):**  Vedant and Vinayak are setting up servers, with Vinayak sharing links related to Docker configuration.  Nivedita provides the Google Meet link for collaboration.
+*   **Site Performance & Issue Reporting (16:33):** Nivedita reports an issue with the site being slow.
+*   **Billing Discussions (17:18-17:20):**  Nivedita and Vedant discuss invoice discrepancies.
+*   **Card Enabling & OTP Generation:** Discussion about enabling cards and generating OTPs.
+*   **Passbook Discovery (16:20):** Nivedita finds a passbook.
+
+**Participants:** Nivedita Tiwari, Vedant Ghodekar, Vinayak Gaikwad, Harish, Aishwarya, Madhuri, and Vedant.
+
+---
+
+Would you like me to break this down further into smaller timeline entries, or perhaps focus on a specific aspect of the discussion (e.g., the server setup process)?
+Okay, here’s a summarized breakdown of the text, formatted as Jira timeline entries. I’ve focused on key actions, decisions, and discussions – aiming for clarity and actionable information.
+
+---
+
+**Jira Timeline Entries**
+
+**Entry 1: Initial Setup & Communication (Day 1)**
+
+*   **Summary:** Project Kickoff & Initial Team Communication
+*   **Details:** Discussion about project scope, initial meeting location (F residency/cafe), and introductions.  Confirmation of meeting times and initial contact with Vicky Sir.  Early discussions about technology (OpenAI, Redis, Flask).
+*   **Priority:** High - Establishing foundational communication.
+
+**Entry 2: Technology Discussion & Initial Technical Challenges (Day 1-2)**
+
+*   **Summary:** Exploring Tech Stack & Early Technical Issues
+*   **Details:** Focus on Superset dashboards, OpenAI integration (API key, OTP delivery), Redis caching, and initial issues with the logo display and a failed transaction attempt.  Conversation about Docker containers and performance optimization.
+*   **Priority:** Medium - Addressing fundamental technical roadblocks.
+
+**Entry 3:  OpenAI & Data Access (Day 2-3)**
+
+*   **Summary:** OpenAI API Key Setup & Data Availability
+*   **Details:** Discussions centered around acquiring and activating an OpenAI API key (Aishwarya’s task), accessing forecast data, and concerns about data visualization and cleaning needs (Nivedita’s questions).
+*   **Priority:** Medium – Critical for core functionality
+
+**Entry 4:  Technical Troubleshooting & Performance Concerns (Day 3-4)**
+
+*   **Summary:** Addressing Logo Display and Transaction Issues
+*   **Details:**  Troubleshooting the logo display problem (Inayak suggests a card), attempting a transaction with issues (Inayak’s failed attempt), and identifying potential performance overhead.
+*   **Priority:** High - Urgent – Resolving critical technical issues.
+
+**Entry 5:  Data Cleaning & Requirements Definition (Day 4-5)**
+
+*   **Summary:** Defining Data Needs & Cleaning Strategy
+*   **Details:** Nivedita emphasizes the importance of data cleaning, setting requirements for data cleaning, and planning charts based on number output and patterns over time.
+*   **Priority:** Medium - Supporting Data Quality
+
+**Entry 6:  Final Resolution (Day 5)**
+
+*   **Summary:**  Final Wrap-up & Action Items
+*   **Details:**  Inayak suggests trying local llm before and mentions it is dumb and slow.  Nivedita emphasizes the need for setting requirements for data cleaning.
+*   **Priority:** Low - Closure of discussions, confirming next steps.
+
+---
+
+**Notes:**
+
+*   This is a summary – the original text contains much more detail.
+*   I’ve aimed for a level of detail suitable for Jira timeline entries.  You may need to adjust the details further based on your team’s specific needs.
+*   **Consider adding links to the original text** to provide context.
+
+Would you like me to refine this further, perhaps focusing on specific aspects or adding more granular details?
+Okay, here's a breakdown of the text, summarized into Jira timeline entry-style bullet points. I’ve focused on key actions, decisions, and discussions:
+
+**February 14, 2025**
+
+*   **Nivedita Tiwari:** Uploaded media files and raised the need to rename them.
+*   **Vedant Ghodekar:** Suggested not to work too much unpaid.
+*   **Inayak Gaikwad:** Asked to enable international transactions on a debit card.
+*   **Discussion:** General brainstorming around potential issues and solutions related to technical challenges.
+
+**February 15, 2025**
+
+*   **Inayak Gaikwad:** Planned to leave for Nashik.
+*   **Vedant Ghodekar:** Suggested going together to Nashik to discuss salary.
+*   **Inayak Gaikwad:** Received his card.
+*   **Vedant Ghodekar:** Asked about Ngrok.
+*   **Discussion:** Continued exploration of technical difficulties and potential next steps.
+
+**February 16, 2025**
+
+*   **Inayak Gaikwad:** Sent some media files.
+*   **Nivedita Tiwari:** Asked a question.
+*   **Technical Discussion:** Exploring port configurations (SSH access) - Inayak suggested opening numerous ports once a static IP is acquired.
+*   **Technical Issue:** Inayak encountered a 405 error in the Superset API due to an improper payload.  Advice given to try different methods (GET and POST).
+
+**February 17, 2025**
+
+*   **Technical Exploration:** Continued discussion and troubleshooting of the Superset API error, examining GET and POST methods.
+
+**February 18, 2025**
+
+*   **Planning & Scheduling:**  A participant planned a half-day schedule for the following day.
+
+**Note:**  This summary is based purely on the text provided. A real Jira timeline would likely require additional fields (e.g., assignee, priority, description, links to related issues).
+
+Would you like me to refine this summary further based on any specific focus you’d like to emphasize (e.g., technical issues, planning, discussions)?
+Okay, here’s a summary of the text, broken down into Jira timeline entry bullet points, categorized for clarity:
+
+**I. Feature Flag & Embedding Investigation (High Priority - Immediate)**
+
+*   **Task:** Verify Feature Flag `FEATURE_FLAGS: { "EMBEDDED_SUPERSET": true }` is correctly enabled across all relevant environments.
+*   **Details:** Nivedita confirmed flag was enabled, but verification is needed to confirm propagation.
+*   **Assignee:** Vedant Ghodekar (Initial Investigation)
+*   **Priority:** High - Core functionality issue.
+
+**II. Ngrok & Embedding Challenges (Medium Priority - Investigation & Troubleshooting)**
+
+*   **Task:** Investigate Ngrok’s impact on iframe embedding.
+*   **Details:** Nivedita has previously noted potential issues with Ngrok and embedding.
+*   **Assignee:** Vedant Ghodekar (Investigation & Troubleshooting)
+*   **Priority:** Medium – Potential blocker for UI integration.
+*   **Action:** Review Ngrok documentation and explore alternative communication methods.
+
+**III.  Communication & Collaboration (Ongoing Support)**
+
+*   **Task:**  Establish a robust communication channel (beyond Ngrok).
+*   **Details:**  Discuss alternative options for communication due to Ngrok limitations.
+*   **Assignee:** Inayak Gaikwad, Vedant Ghodekar
+*   **Priority:** Low -  Proactive measure for future issues.
+
+
+**IV. Meeting Logistics & Decision-Making (Short-Term - Task Completion)**
+
+*   **Task:**  Confirm Meeting Time & Location.
+*   **Details:**  Proposed time: 12:30 PM (Inayak’s Location - Baramati).
+*   **Assignee:** Inayak Gaikwad (Coordination)
+*   **Priority:** High - Requires prompt decision.
+
+**V.  Technical & Infrastructure (Ongoing - Exploration)**
+
+*   **Task:**  Explore Vercel Webserver Setup
+*   **Details:**  Research and implement a Vercel webserver for project hosting.
+*   **Assignee:**  (To be assigned - Requires technical expertise)
+*   **Priority:** Low -  Long-term infrastructure improvement.
+
+
+
+**VI.  Documentation & Knowledge Sharing (Continuous)**
+
+*   **Task:** Review Ngrok documentation.
+*   **Details:**  To assist with troubleshooting Ngrok related issues.
+*   **Assignee:** Vedant Ghodekar (Ongoing)
+
+
+---
+
+**Notes for Jira Timeline Entry Creation:**
+
+*   **Estimated Effort:** (To be added by the assignee)
+*   **Dependencies:**  Verify the completion of related tasks.
+*   **Linked Issues:**  Connect to relevant bug reports or feature requests.
+
+Would you like me to refine any of these bullet points or create additional entries based on more specific information?
+Okay, here’s a Jira timeline entry summary based on the provided text, broken down into bullet points for clarity and actionable items. I've grouped related events for better organization:
+
+**Overall Context & Key Individuals:**
+
+*   **Core Discussion:** The primary focus is a conversation between Nivedita Tiwari, _/inayak Gaikwad, and Vedant Ghodekar, revolving around a potential business opportunity/venture.
+*   **Key Locations:** Nashik (Phoenix), Pune
+*   **Important Note:** There’s a significant element of informal communication and potentially some misinterpretations or anxieties present.
+
+**Timeline Events & Actions:**
+
+*   **March 3rd, 2025 (15:38):** Vedant informs Anil to connect the monitor *before* entering the password – highlighting a technical issue needing resolution.
+*   **March 4th, 2025 (00:01):** Server downtime reported; Anil unavailable, suggesting a period of self-directed learning/troubleshooting.
+*   **March 4th, 2025 (11:22):** Vedant shares the server login password ("ghca@548."). – *Action: Verify and secure this password.*
+*   **March 4th, 2025 (11:49):** A message is pinned – *Action: Determine the content of this pinned message.*
+*   **March 4th, 2025 (13:14):** Vedant reports server startup – *Confirmation: Server is now operational.*
+*   **March 4th, 2025 (14:29):** Nivedita shares about discussing something at home, and Inayak questions what was said. – *Action: Clarify the topic of Nivedita’s discussion.*
+*   **March 4th, 2025 (15:38):** Inayak mentions having reasons for joining and traveling to Pune to meet Vedant at 8:00 pm. – *Action: Understand the reasons and confirm the meeting time.*
+*   **March 4th, 2025 (18:00):** Meeting at Phoenix, Nashik confirmed. – *Action: Ensure everyone is aware of the location and time.*
+*   **March 4th, 2025 (Approx. 20:00):** Inayak misses a train to Pune due to work.
+*   **Ongoing:** Discussion about connecting to SSH and sharing the server address. – *Action: Establish secure SSH access and share appropriate server details.*
+
+**Additional Considerations & Potential Risks:**
+
+*   **Password Security:** The shared password ("ghca@548.") poses a significant security risk. Immediate steps to change it are crucial.
+*   **Communication & Clarification:** There appear to be communication gaps and potential misunderstandings.  More focused clarification is needed.
+*   **Power Issues:** The mention of "lack of uninterrupted power" suggests a potential operational challenge.
+
+---
+
+**To help me refine this further, could you tell me:**
+
+*   What is the overall goal or project this timeline is related to?
+*   Are there any specific questions you’d like me to delve deeper into based on this summary?
+Here’s a breakdown of the text, formatted for Jira timeline entries:
+
+**Phase 1: Initial Planning & Tech Assessment (Feb 14-16)**
+
+*   **Task:** Project Naming & Domain Research
+    *   **Details:** Discussions around potential names for the project (Questora Tech), exploring available domains on Cloudflare. Nivedita suggests alternative names, avoiding “mauli”.
+    *   **Assignee:** Vedant Ghodekar, _/inayak Gaikwad, Nivedita Tiwari
+*   **Task:** Tech Stack Exploration - Lynx Framework
+    *   **Details:** Initial assessment of the Lynx framework – its “write once, use everywhere” concept. Concerns raised about coding from scratch and library limitations.
+    *   **Assignee:** Vedant Ghodekar
+*   **Task:** Parameter List Request
+    *   **Details:** Request for a comprehensive list of parameters for a cement delivery problem, likely for modeling and analysis.
+    *   **Assignee:** Vedant Ghodekar
+
+**Phase 2: Deep Dive & Alternatives (Feb 17-18)**
+
+*   **Task:** PWA Exploration
+    *   **Details:**  _/inayak Gaikwad suggests exploring Progressive Web Apps (PWAs) as an alternative to Lynx.
+    *   **Assignee:** _/inayak Gaikwad
+*   **Task:** React & Next.js Discussion
+    *   **Details:**  Vedant and _/inayak discuss the future relevance of React and the potential of Next.js.  Emphasis on focusing on current essential skills.
+    *   **Assignee:** Vedant Ghodekar, _/inayak Gaikwad
+*   **Task:** Parameter List Received
+    *   **Details:** Received the initial list of parameters for the cement delivery problem.
+    *   **Assignee:** Vedant Ghodekar
+
+**Phase 3: Logistics & Refinement (Feb 19-20)**
+
+*   **Task:**  Parameter List Review & Discussion
+    *   **Details:** Continued discussion and review of the parameter list for the cement delivery problem.
+    *   **Assignee:** Vedant Ghodekar, _/inayak Gaikwad
+*   **Task:** Paid Promotion Exploration
+    *   **Details:**  Discussion about paid promotion strategies and potential marketing channels. Nivedita suggests sending out an invite link.
+    *   **Assignee:** Nivedita Tiwari
+
+**Phase 4: Wrap-up & Future Actions (Feb 21)**
+
+*   **Task:** Bill Preparation
+    *   **Details:**  Request for a bill for February AWS usage.
+    *   **Assignee:** Vedant Ghodekar
+
+This breakdown provides a structured outline that can be translated into specific Jira tasks with associated timelines and assignees.
+Okay, here's a breakdown of the text, formatted as Jira timeline entries with key action items and considerations, based on the summarized information:
+
+**Timeline Entry 1: Initial Setup & DNS Configuration (8th March 2025)**
+
+*   **Summary:**  Initial work begins on setting up a server environment, focusing on SSH access and utilizing Cloudflare for secure tunneling.
+*   **Tasks:**
+    *   Install Ubuntu Server.
+    *   Configure Cloudflare Tunnel for secure SSH access.
+    *   Verify SSH functionality.
+*   **Dependencies:** Vedant Ghodekar (Cloudflare expertise).
+*   **Estimated Time:** 2-4 hours
+
+**Timeline Entry 2:  Name Selection for Nashik Location (8th March 2025 - Ongoing)**
+
+*   **Summary:**  Discussion regarding a suitable name for the Nashik location being developed – exploring “Questora” and “Mauli++”.
+*   **Tasks:**
+    *   Evaluate "Questora" vs. "Mauli++" based on business suitability.
+    *   Consider alternative names beyond the initial suggestions.
+    *   **Decision Point:**  Final name selection needs agreement from all parties.
+*   **Priority:** High – Brand identity is important.
+*   **Assigned To:** Nivedita Tiwari (Lead)
+
+**Timeline Entry 3:  Website Development & API Integration (Ongoing)**
+
+*   **Summary:**  Work is underway on building a website and integrating with relevant APIs.
+*   **Tasks:**
+    *   Develop website concept and design.
+    *   Identify and integrate necessary APIs.
+    *   Define specific tasks and parameters.
+*   **Dependencies:** Requires input from various teams (unspecified).
+*   **Estimated Time:** Dependent on the complexity of API integration.
+
+**Timeline Entry 4:  Obedience & Performance (8th March 2025 - Initial)**
+
+*   **Summary:** Initial discussion surrounding Nivedita’s commitment and her willingness to be compliant.
+*   **Tasks:**
+   *   Verify commitment from Nivedita to comply for 7 months.
+   *   Assess Nivedita's performance to see if she can be effective.
+*   **Dependencies:**  Requires collaboration between Nivedita and others.
+
+**Timeline Entry 5:  Collaboration & Communication (Ongoing)**
+
+*   **Summary:**  Emphasis on teamwork, communication, and completing assigned responsibilities.
+*   **Tasks:**
+    *   Maintain open communication channels.
+    *   Ensure all team members are aware of their roles and responsibilities.
+    *   Address any conflicts or issues promptly.
+
+**Notes:**
+
+*   This summary is based on the provided text.  Further details and context would be needed for a more comprehensive timeline.
+*   Please add more detail to these timeline entries depending on the specifics of the work.
+*   Consider adding estimated effort, dependencies, and priority levels to each entry for effective project management.
+
+Would you like me to elaborate on any of these entries, or create more detailed timeline entries based on specific aspects of the conversation?
+Okay, here’s a Jira timeline entry summary based on the provided text, broken down into actionable items:
+
+**Jira Timeline Entries – Logistics & Project Updates**
+
+*   **09/03/25:**
+    *   **Inayak Gaikwad:**  Arrived in Pune with Sujata & Nilesh.  Focus on logistics parameters (truck maintenance, driver costs).
+*   **10/03/25:**
+    *   **Inayak Gaikwad:** Initiated discussions around productivity, maturity and personal commitments within the company. Introduced new hire, Pooja (Logistics Background). Discussed starting from scratch with software development.
+    *   **Nivedita Tiwari:** Requested a meeting after 6:30 PM
+*   **11/03/25:**
+    *   **Vedant Ghodekar:** Requested a meeting after 6:30 PM
+*   **13/03/25:**
+    *   **Inayak Gaikwad:**  Investigating optimal routes for cement deliveries, aiming for the most cost-effective solution.
+    *   **Inayak Gaikwad:**  Preparing detailed case studies for logistics parameter costs.
+    *   **Inayak Gaikwad & Team:**  Evaluating the potential to add features to existing systems (Fleetx) alongside new development.
+    *   **Inayak Gaikwad:**  Tracking updates and discussing potential investments in career and salary.
+
+**Notes for Jira:**
+
+*   **Assignees:** (To be determined based on actual team roles) – likely Inayak Gaikwad as a key driver.
+*   **Priority:** (To be determined based on urgency) - High, due to potential cost savings and system optimization.
+*   **Labels:** Logistics, Fleetx, Cost Optimization, System Development, New Hire.
+
+---
+
+Would you like me to refine this further or focus on a particular aspect (e.g., prioritize tasks, add more detail)?
+Okay, here's a summary of the text in bullet points, suitable for creating Jira timeline entries:
+
+*   **March 20 Review:** Vedant Ghodekar scheduled a final review for March 20th, focusing on project requirements.
+*   **PC Performance Issue:** Inayak Gaikwad reported slow PC performance due to local image recognition.
+*   **Nashik Trip Inquiry:** Inayak Gaikwad asked about a trip to Nashik on March 14th.
+*   **Aishwarya Updates:** Inayak Gaikwad advised contacting Aishwarya for project updates.
+*   **Holi Wishes:** Inayak Gaikwad suggested wishing someone Happy Holi.
+*   **Safety & Contact:** Inayak Gaikwad recommended not being alone during an event and suggested contacting Aishwarya or Madhuri for safety.
+*   **Wellness Advice:** Inayak Gaikwad advised against overworking and suggested joining the team in May.
+*   **Preparation for April:** Inayak Gaikwad advised preparing for April.
+
+---
+
+Would you like me to do anything else with this text, such as:
+
+*   Categorize these entries into different Jira task types (e.g., "Bug," "Task," "Review")?
+*   Expand on any of these points with more detail (if available)?

@@ -1,0 +1,43 @@
+# SummariseWhatsAppChatToJiraEvents ✨
+Turn long WhatsApp chat logs into concise summaries and push actionable items to Jira.
+
+## Overview
+This toolkit streamlines:
+- Summarizing large text files into structured notes.
+- Optionally using a local LLM.
+- Creating Jira issues via REST API from the generated summaries.
+
+Ideal for converting chat transcripts into a project timeline or backlog.
+
+## Project Structure
+- Step-01_summarize_large_files_using_gpt4.py — Summarize large files via an LLM API.
+- Step-02_summrize_using_ollama.py — Summarize using a local Ollama setup (optional).
+- Step-03_add_to_jira_using_api.py — Create Jira issues based on summaries.
+
+Artifacts:
+- summaries.json — Intermediate summaries.
+- summaries2.md — Human-readable summary.
+- final_summary.txt — Final consolidated summary.
+- list_issues_of_adding_to_jira.json — Example output of created issues.
+
+## Requirements
+- Python 3.10+
+- virtualenv
+- pip packages: requests
+
+## Setup
+
+1) Create and activate a virtual environment
+
+
+2) Configure environment variables
+
+
+3) Prepare your input
+Place your source text (e.g., a WhatsApp export) where Step-01 can access it, or ensure summaries.json exists if resuming.
+
+## Usage
+
+Summarize a large file with an LLM:
+
+Summarize using Ollama (if applicable):

@@ -1,0 +1,92 @@
+[
+    {
+        "date": "August 18, 2024",
+        "summary": "End-to-End Encryption, Group Creation & Renaming, Information Sharing",
+        "description": "Task: Implemented End-to-End Encryption (Completed).\nTask: Created 'Hca' group, renamed to 'H.C.A', and edited description.\nInformation Sharing: Nivedita Tiwari shared company legitimacy information."
+    },
+    {
+        "date": "August 19, 2024",
+        "summary": "Group Icon Change, Meeting Schedule Update, Logistics Coordination, Data Sharing",
+        "description": "Task: Group icon was changed and then deleted.\nTask: Presentation practice schedule moved to 5 pm.\nTask: Group members coordinated travel plans and addressed potential rain.\nTask: Link to http://www.nitttrc.edu shared."
+    },
+    {
+        "date": "August 20, 2024",
+        "summary": "Individual To-Do List, Trip Planning, Group Expansion, Internship Discussion",
+        "description": "Task: Inayak Gaikwad's To-Do List included fixing LinkedIn profile, booking a bus ticket, watching lectures, packing dress, and avoiding bad language.\nTask: Planned trip to Pune and Nashik.\nTask: Darshan Gawali added to the group.\nTask: Discussions on intern roles, profiles, and accommodation."
+    },
+    {
+        "date": "August 21, 2024",
+        "summary": "Communication, Meeting Logistics, Presentation Review",
+        "description": "Task: Playful comment about someone falling down the stairs.\nTask: Discussion on meeting times, considering audio options (WhatsApp/Meet).\nTask: Group members discussed revising PowerPoint presentations."
+    },
+    {
+        "date": "August 22, 2024",
+        "summary": "Data Request, Documentation Planning, Tech Stack Discussion, Meeting Scheduling",
+        "description": "Task: Request for Aadhar card data and photos.\nTask: Planned to start version 2 documents, requested sample images.\nTask: Discussed tech stack and meeting with Piyush sir.\nTask: Meeting scheduled for the day after tomorrow."
+    },
+    {
+        "date": "August 23, 2024",
+        "summary": "Tech Stack Decision, Piyush Availability, Role of Piyush, Meeting Scheduling",
+        "description": "Task: Decided to finalize the tech stack the next day.\nTask: Need to ask Piyush for availability due to his brother's wedding.\nTask: Discussed Piyush's role in guiding the project.\nTask: Earliest meeting time considered was 6 am the next day."
+    },
+    {
+        "date": "August 24, 2024",
+        "summary": "Jira Invitation, Invitation Issue, Meeting Scheduling, Meeting Location",
+        "description": "Task: Inayak Gaikwad invited someone to accept a Jira invitation.\nTask: Discussed not receiving the invitation and checking spam folders.\nTask: Vedant Ghodekar proposed rescheduling a meeting for the next day.\nTask: Planned to meet at Deccan metro station."
+    },
+    {
+        "date": "August 25, 2024",
+        "summary": "Follow-up on Jira Invitation, Team Collaboration",
+        "description": "Task: Discussion on missing Jira invitation and checking spam folders.\nTask: Group collaboration on meeting logistics and confirming attendance."
+    },
+    {
+        "date": "August 26, 2024",
+        "summary": "Meeting Confirmation, Tech Stack Discussion",
+        "description": "Task: Group confirmed the upcoming meeting time.\nTask: Continued discussions on the tech stack and platform for development."
+    },
+    {
+        "date": "August 27, 2024",
+        "summary": "Logistics Planning, Finalizing Meeting Agenda",
+        "description": "Task: Group worked out the logistics for the next meeting, including timing and location.\nTask: Finalized the meeting agenda, covering tech stack decisions and future tasks."
+    },
+    {
+        "date": "August 28, 2024",
+        "summary": "Tech Decision, Project Timeline Setup",
+        "description": "Task: Final decisions were made on the tech stack.\nTask: Discussed setting up a timeline for the project, with key milestones and deliverables."
+    },
+    {
+        "date": "August 29, 2024",
+        "summary": "First Full-Team Meeting, Roles & Responsibilities",
+        "description": "Task: Held the first full-team meeting to assign roles and responsibilities for the project.\nTask: Discussions included coding standards, tool usage, and regular communication channels."
+    },
+    {
+        "date": "August 30, 2024",
+        "summary": "Progress Review, Feedback on Initial Work",
+        "description": "Task: Group reviewed the progress made so far on the project.\nTask: Provided feedback on the initial work, with suggestions for improvement and next steps."
+    },
+    {
+        "date": "August 31, 2024",
+        "summary": "Sprint Planning, Next Milestones",
+        "description": "Task: Planned the next sprint, defining tasks and priorities.\nTask: Set milestones for the upcoming weeks and assigned tasks to each team member."
+    },
+    {
+        "date": "September 1, 2024",
+        "summary": "Online Meeting, Video Editing Tasks, Article Discussion",
+        "description": "12:00 PM - 3:30 PM: Planned online meeting at 3:00 PM.\nOngoing: Inayak will send a YouTube link for reference on annotations.\nOngoing: Inayak will send descriptions, editing notes, and a title slide for a video. Discussion on reading an article."
+    },
+    {
+        "date": "September 2, 2024",
+        "summary": "Phoenix Meeting, Tech Discussions, Follow-up",
+        "description": "Location: Phoenix (Near Food Court/Burger King).\nTopics: Edge detection, possible architectures, tech stack, video annotations, dataset discussion (layoutlmv3, FunSD), LLM Mode discussion.\nFollow-up: Need to clarify the time of the online meeting (3:00 PM) and confirm attendee availability."
+    },
+    {
+        "date": "Sprint 1",
+        "summary": "Project Setup & Data Exploration",
+        "description": "Task 1: Project Initialization & Repository Setup (2 Story Points) – @Inayak Gaikwad - Setting up the initial project repository (including branch naming convention).\nTask 2: Data Collection & Initial Dataset Review (3 Story Points) – @Inayak Gaikwad - Reviewing the initial 5000-image dataset and identifying initial categories.\nTask 3: Model Exploration & Initial Experimentation (5-8 Story Points) – @Inayak Gaikwad - Exploring potential models for document type identification and logo detection.\nTask 4: Google Vision Integration Research (2-3 Story Points) – Nivedita Tiwari - Researching and evaluating Google Vision API for feature extraction."
+    },
+    {
+        "date": "Sprint 2",
+        "summary": "Model Training & Accuracy Improvement",
+        "description": "Task 5: Data Cleaning & Label Enhancement (8-10 Story Points) – @Inayak Gaikwad - Cleaning and expanding the 5000-image dataset, adding a new label for “unclear” photos.\nTask 6: Model Training & Validation (Initial) (5-7 Story Points) – @Inayak Gaikwad - Training the chosen model with the cleaned dataset and tracking initial accuracy.\nTask 7: Accuracy Analysis & Parameter Tuning (3-5 Story Points) – @Inayak Gaikwad - Analyzing validation accuracy (98.36%) and starting initial parameter tuning."
+    }
+]
