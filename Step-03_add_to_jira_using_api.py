@@ -4,8 +4,8 @@ import base64
 
 # Jira configuration
 JIRA_URL = "https://hcabuildingmaterials.atlassian.net"
-JIRA_EMAIL = "vinayakdwarkobagaikwad@gmail.com"
-API_TOKEN = "ATATT3xFfGF0SbuAsN_iS-IvEeudRstzNJ2lhC4490skZuU3LGcpEc5u54JcWdyo01FLIgwjO2JkRkWQmM27PzK07w6uCG9YGqxFlNsMH3vnFP50SG6Q_--RWOeVs3tS1ianHyga_7KCFXXV0eL2XiInoE697Pq6hCs-Mujx70DlKdXiiNarAgw=249C1E44"
+JIRA_EMAIL = ""
+API_TOKEN = ''
 PROJECT_KEY = "KAN"
 
 
